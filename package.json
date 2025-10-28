@@ -1,0 +1,18 @@
+{
+  "name": "wordle-boca-river",
+  "version": "1.0.0",
+  "description": "Juego tipo Wordle con jugadores de Boca y River - SSR con Handlebars",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "express-handlebars": "^7.1.2",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

@@ -1,0 +1,12 @@
+<h2>¡Adiviná el apellido!</h2>
+<p>Cantidad de letras: {{gameData.currentWordLength}}</p>
+<p>Intentos restantes: {{gameData.attemptsLeft}}</p>
+
+<form id="guess-form">
+  <input type="text" name="guess" maxlength="{{gameData.currentWordLength}}" required>
+  <button type="submit">Enviar</button>
+</form>
+
+<div id="result"></div>
+
+<script src="/js/game.js"></script>
